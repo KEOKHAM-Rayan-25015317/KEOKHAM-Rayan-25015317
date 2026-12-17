@@ -1,44 +1,38 @@
 <h1 align="center">Hi, I'm Rayan 👋</h1>
 
 <h3 align="center">
-Film Studies Student | Visual Creation, Graphic Design & Development
+Computer Science Student | Software Development, AI & Cybersecurity
 </h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <a href="mailto:keokhamr@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://YOUR-PORTFOLIO.framer.website">
-    <img src="https://img.shields.io/badge/Portfolio-0055FF?style=for-the-badge&logo=framer&logoColor=white"/>
-  </a>
-  <img src="https://img.shields.io/badge/Open_to_opportunities-238636?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Open_to_work--study_(alternance)-238636?style=for-the-badge"/>
 </p>
 
 ## About me
 
-- 🎓 Third-year Bachelor's student in Film Studies (AMI track).
-- 🔬 Scientific background before moving into film and digital media.
-- 🎬 Working across short films, 3D, illustration & animation, graphic design and photography.
-- 💻 Also involved in team software projects: web development, UML modeling and design patterns.
-- 🚀 Interested in graphic design and project management.
+- 🎓 Second-year student in the BUT Informatique (Computer Science) program in Aix-en-Provence.
+- 📍 Based in Aix-en-Provence, France.
+- 🤖 Passionate about artificial intelligence and computer science in general.
+- 🎯 Long-term goal: specializing in AI, cybersecurity or data.
+- 💼 Looking for a 24-month work-study position (alternance) in development, cybersecurity, networking, databases or web development.
 
 ## Languages & Technologies
 
-### Development
+### Programming languages
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Web & Databases
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![UML](https://img.shields.io/badge/UML-FABD14?style=for-the-badge&logoColor=black)
-
-### Creative tools
-
-![Framer](https://img.shields.io/badge/Framer-0055FF?style=for-the-badge&logo=framer&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
-![Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logoColor=black)
-![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logoColor=black)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Development tools
 
@@ -51,17 +45,21 @@ Film Studies Student | Visual Creation, Graphic Design & Development
 
 | Project | Description | Technologies |
 | :--- | :--- | :--- |
-| [CyberScape](https://github.com/noepetit/CyberScape) | Team web project, with class and use-case UML diagrams. | HTML, CSS, UML |
-| [Qualité de dev](https://github.com/Imen-Ben-gadha/Qualit--dev) | Group project focused on code quality, issue tracking and design patterns. | Java, Git |
-| [Design Patterns Wiki](https://github.com/Imen-Ben-gadha/WIKI-mod-les-conception-) | Collaborative wiki on design patterns; I wrote part of the Decorator page. | Markdown |
-| [Portfolio](https://YOUR-PORTFOLIO.framer.website) | Personal portfolio: short films, 3D, illustration & animation, graphic design, photography. | Framer |
+| Candy Crush | Match-3 game: 2D grid as matrices, match-detection algorithms, game loop, user input handling and live score. | C++ |
+| Website | Website designed from a mockup and deployed, with business logic and team version control on GitHub. | HTML, CSS, JS |
+| [Qualité de dev](https://github.com/Imen-Ben-gadha/Qualit--dev) | Team project on code quality, issue tracking and design patterns. | Java, Git |
+| [CyberScape](https://github.com/noepetit/CyberScape) | Team web project with class and use-case UML diagrams. | HTML, CSS, UML |
 
 ## Currently learning
 
-- Graphic design and visual identity
-- Project management and team workflows
-- Software design patterns and code quality
-- 3D and motion design
+- Application design and software architecture
+- Database design and management
+- System administration and networking
+- Artificial intelligence and data
+
+## Spoken languages
+
+🇫🇷 French (native) · 🇱🇦 Lao (native) · 🇬🇧 English (B2) · 🇪🇸 Spanish (B1)
 
 ## GitHub Statistics
 
@@ -75,4 +73,4 @@ Film Studies Student | Visual Creation, Graphic Design & Development
 
 ## Contact
 
-[LinkedIn — Rayan Keokham](https://www.linkedin.com/in/YOUR-LINKEDIN/) · [Portfolio](https://YOUR-PORTFOLIO.framer.website)
+📧 [keokhamr@gmail.com](mailto:keokhamr@gmail.com)
